@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evan Brown</title>
+<meta name="claude:search" content="Personal portfolio and resume website for Evan Brown, a product marketer and MBA candidate. Projects are styled as vinyl records in a crate; tapping a sleeve plays it on an illustrated turntable. Includes case studies, a career timeline, home lab and contact. Bold persimmon, black and yellow record-sleeve look.">
+<meta name="description" content="Evan Brown: product marketer, ex-Microsoft cybersecurity, Texas McCombs MBA.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4603a,#36110a);--ink:light-dark(#190d09,#ffe9df);--pop:#ffd447;--sky:light-dark(#c4e6f2,#17343f);--paper:light-dark(#fff,#1f0a06);--k:#190d09}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:118%;font-weight:850;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--k);color:#fff;font-weight:700;text-decoration:none;border-radius:99px}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;font-weight:650}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:first-child{margin-right:auto;font-weight:850;font-stretch:118%;font-size:19px}
+.hero{padding-top:14px;padding-bottom:36px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:20px}
+h1{font-size:clamp(36px,5.4vw,52px)}
+.top p{margin:18px 0 24px;font-size:18px}
+.deck{width:100%;height:auto;display:block}
+#disc{transform-origin:215px 210px;animation:spin 4s linear infinite}
+#arm{transform-origin:480px 88px;transform:rotate(0deg);transition:transform .45s ease}
+.lift #arm{transform:rotate(-24deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.crate{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:8px 4px 14px;margin-top:22px}
+.crate button{flex:1 0 128px;max-width:200px;scroll-snap-align:start;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;font-size:15px;text-align:left;cursor:pointer}
+.crate svg{display:block;width:100%;height:auto;margin-bottom:8px;box-shadow:5px 5px 0 #0004;transition:transform .2s}
+.crate button:hover svg{transform:translateY(-4px)}
+.crate [aria-pressed=true] svg{outline:4px solid var(--pop)}
+.now{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;margin-top:6px}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr);margin-top:8px}.top p{margin:12px 0 16px}nav a:first-child{width:100%}nav{gap:0 24px}}
+</style>
+<header class="band hero" id="top"><div class="in">
+<nav><a href="#top">Evan Brown</a><a href="#records">Work</a><a href="#credits">Resume</a><a href="#lab">Lab</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<div>
+<h1>I tell the story. I also run the servers.</h1>
+<p>I'm a product marketer with five years in cybersecurity at Microsoft, now finishing my MBA at Texas McCombs. I take products that are hard to explain and make people care about them.</p>
+<a class="btn" href="#records">Flip through the work</a>
+</div>
+<svg class="deck" id="deck" viewBox="0 0 560 420" role="img" aria-label="A turntable playing the selected project">
+<defs><linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd447"/><stop offset="1" stop-color="#f3b526"/></linearGradient><linearGradient id="vin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a2a25"/><stop offset=".5" stop-color="#140a07"/><stop offset="1" stop-color="#2c1d18"/></linearGradient></defs>
+<rect x="22" y="26" width="530" height="386" rx="22" fill="#0004"/>
+<rect x="8" y="8" width="530" height="386" rx="22" fill="url(#wood)"/>
+<rect x="8" y="366" width="530" height="28" rx="14" fill="#c98a12"/>
+<circle cx="222" cy="219" r="180" fill="#b97d0f"/><circle cx="215" cy="210" r="180" fill="#e9e2dc"/>
+<g id="disc"><circle cx="215" cy="210" r="170" fill="url(#vin)"/>
+<g fill="none" stroke="#ffffff1c" stroke-width="1.5"><circle cx="215" cy="210" r="158"/><circle cx="215" cy="210" r="146"/><circle cx="215" cy="210" r="131"/><circle cx="215" cy="210" r="118"/><circle cx="215" cy="210" r="104"/><circle cx="215" cy="210" r="90"/></g>
+<path d="M215 210 160 57a163 163 0 0 1 60-10z M215 210l55 153a163 163 0 0 1-60 10z" fill="#ffffff14"/>
+<circle id="lab1" cx="215" cy="210" r="66" fill="#2f6bff"/><path id="lab2" d="M149 210a66 66 0 0 0 132 0z" fill="#190d09"/>
+<text id="labt" x="215" y="190" text-anchor="middle" font-family="Archivo,Arial" font-weight="850" font-size="17" fill="#fff">Microsoft</text>
+<text x="215" y="246" text-anchor="middle" font-family="Archivo,Arial" font-weight="650" font-size="13" fill="#fff">Evan Brown</text>
+<circle cx="215" cy="210" r="6" fill="#e9e2dc"/></g>
+<g id="arm"><path d="M480 88 462 262 372 318" fill="none" stroke="#7a4d05" stroke-width="9" stroke-linejoin="round" transform="translate(6 8)" opacity=".5"/><path d="M480 88 462 262 372 318" fill="none" stroke="#f5f1ee" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path d="m386 300-34 20 11 18 34-20z" fill="#190d09"/><rect x="464" y="40" width="34" height="30" rx="5" fill="#190d09"/></g>
+<circle cx="480" cy="88" r="27" fill="#190d09"/><circle cx="480" cy="88" r="14" fill="#f5f1ee"/>
+<circle cx="478" cy="336" r="22" fill="#190d09"/><path d="M478 336v-17" stroke="#f4603a" stroke-width="5" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="crate" id="crate" aria-label="Projects"></div>
+<div class="now"><strong id="np" aria-live="polite">Now playing: Microsoft</strong><a id="npl" href="#microsoft">Read the liner notes</a></div>
+</div></header>
+
+<style>
+#records{background:var(--paper)}
+.rec{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(32px,4.5vw,56px) 0;align-items:start}
+.rec+.rec{border-top:2px solid var(--ink)}
+.rec>svg{width:100%;height:auto;display:block}
+.rec h3{font-size:clamp(25px,3.6vw,36px)}
+.meta{font-weight:650;margin:8px 0 16px}
+.rec p+p{margin-top:12px}
+.nums{display:flex;flex-wrap:wrap;gap:16px 36px;margin:22px 0 0;padding:0;list-style:none}
+.nums b{display:block;white-space:nowrap;font-size:clamp(30px,4.5vw,44px);font-weight:850;font-stretch:118%;line-height:1.1}
+.nums li{max-width:190px;font-size:15px;line-height:1.35}
+@media(max-width:700px){.rec{grid-template-columns:minmax(0,1fr)}.rec>svg{max-width:210px}}
+</style>
+<main>
+<section class="band" id="records"><div class="in">
+<h2>The work</h2>
+
+<article class="rec" id="microsoft"><svg data-art="microsoft" viewBox="0 0 200 200" aria-hidden="true"></svg><div>
+<h3>Making cybersecurity make sense</h3>
+<p class="meta">Microsoft, product marketing manager, 2020 to 2025</p>
+<p>Security products are dense, and security buyers are skeptical. I spent five years standing between the two. I sat down with Fortune 500 CISOs, learned what they worried about, and turned it into stories, sales tools and events that landed.</p>
+<p>By the end I was running go-to-market for the events portfolio: 20+ large shows at a time, 150+ internal experts, and seven outside project managers.</p>
+<ul class="nums"><li><b>$750M+</b>pipeline influenced</li><li><b>40+</b>security products taken to market</li><li><b>30%</b>cut in customer churn on the digital store</li></ul>
+</div></article>
+
+<article class="rec" id="dell"><svg data-art="dell" viewBox="0 0 200 200" aria-hidden="true"></svg><div>
+<h3>Fixing the moment customers give up</h3>
+<p class="meta">Dell Technologies, product manager MBA intern, summer 2026</p>
+<p>Every return and every repeat support call has a price. Dell calls it the Cost of Dissatisfaction. I owned two workstreams to bring it down and took both from idea to execution in 12 weeks.</p>
+<p>The first taught Dell's AI virtual assistant to triage returns and support, so customers get an answer the first time they ask. The second rebuilt how the Care team keeps a customer who is about to leave.</p>
+<ul class="nums"><li><b>~$1.2M</b>consumer revenue safeguarded</li><li><b>$20K</b>in at-risk revenue saved so far by the new retention journey</li><li><b>12 weeks</b>from idea to execution, twice</li></ul>
+</div></article>
+
+<article class="rec" id="panel"><svg data-art="panel" viewBox="0 0 200 200" aria-hidden="true"></svg><div>
+<h3>From dungeon masters to animators</h3>
+<p class="meta">Panel Studio, with Jacoby Norton and Iris Serinken, 2026</p>
+<p>We pitched a suite of tools for D&amp;D dungeon masters and took third place at the Texas Venture Labs Investment Competition. Then the product found a bigger room: an animation studio for people who can't animate.</p>
+<p><a href="https://www.panel.studio">See it at panel.studio</a></p>
+<ul class="nums"><li><b>3rd</b>Texas Venture Labs Investment Competition</li><li><b>Rising Star</b>Texas Venture Labs award, 2026</li></ul>
+</div></article>
+
+<article class="rec" id="heb"><svg data-art="heb" viewBox="0 0 200 200" aria-hidden="true"></svg><div>
+<h3>A consulting project for Texas's favorite grocer</h3>
+<p class="meta">H-E-B, McCombs Marketing Fellows, fall 2026</p>
+<p>A semester with H-E-B's digital team as part of Marketing Fellows, the McCombs program that puts MBA teams on live problems for real companies.</p>
+</div></article>
+
+<article class="rec" id="buzz"><svg data-art="buzz" viewBox="0 0 200 200" aria-hidden="true"></svg><div>
+<h3>Selling a better morning after</h3>
+<p class="meta">BuzzClear, consumer supplement brand</p>
+<p>BuzzClear makes a supplement for people who want the night out and the next morning too.</p>
+</div></article>
+</div></section>
+
+<style>
+#lab{background:var(--sky)}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lab p{margin-top:16px}
+.lab svg{width:100%;height:auto;display:block}
+@media(max-width:700px){.lab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="lab"><div class="in lab">
+<div><h2>The B-side: a server cluster at home</h2>
+<p>I like knowing how things work, so I build them. Three of these machines run as one cluster. The fourth is my desktop, with a GPU for running AI models locally.</p>
+<p>Between them they block ads across the whole network, look after my photos and give me somewhere to break things safely. When an engineer explains their product to me, I've usually fought with something like it on a Saturday.</p></div>
+<svg viewBox="0 0 560 330" role="img" aria-label="Four home lab machines: Bilbo, Gimli and Hagrid in a cluster, and Icy Tower">
+<path d="M0 290h560v14H0z" fill="#190d09"/><path d="M95 290V60h330M205 60v230M320 60v230" fill="none" stroke="#f4603a" stroke-width="6"/><path d="M425 60h50v60" fill="none" stroke="#f4603a" stroke-width="6"/>
+<g id="boxes"></g></svg>
+</div></section>
+
+<style>
+#credits{background:var(--k);color:#fff}
+.jobs{list-style:none;margin:28px 0 0;padding:0}
+.jobs li{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1.5fr);gap:4px 28px;padding:18px 0;border-top:1px solid #ffffff40}
+.jobs b{font-size:19px;line-height:1.3}
+.jobs span:first-child{color:var(--pop);font-weight:700}
+@media(max-width:760px){.jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="credits"><div class="in">
+<h2>Credits</h2>
+<ol class="jobs">
+<li><span>2025 to 2027</span><b>MBA, Texas McCombs</b><span>President of the Graduate Marketing Network, recruitment chair for Marketing Fellows, McCombs Ambassador and Texas Venture Labs Rising Star. Graduating May 2027.</span></li>
+<li><span>Summer 2026</span><b>Product manager MBA intern, Dell Technologies</b><span>AI assistant triage and customer retention for Consumer Ecommerce.</span></li>
+<li><span>2022 to 2025</span><b>Product marketing manager, cybersecurity events, Microsoft</b><span>Go-to-market for 40+ security products across 20+ large events at a time, including RSA Conference.</span></li>
+<li><span>2021 to 2022</span><b>Product marketing manager, cybersecurity strategy and narrative, Microsoft</b><span>Customer interviews with 10 Fortune 500 CISOs, 15+ technical assets for sales, and a content roadmap across 14 product teams. Created and launched the podcast Secure the Job: Breaking into Cybersecurity.</span></li>
+<li><span>2020 to 2021</span><b>Product marketing manager, digital stores, Microsoft</b><span>A/B testing for dozens of products, in a selective rotational program.</span></li>
+<li><span>Summer 2019</span><b>Marketing intern, Microsoft</b><span>The internship that turned into five years.</span></li>
+<li><span>2016 to 2020</span><b>BBA in marketing, Texas Christian University</b><span>Leadership studies emphasis.</span></li>
+</ol>
+</div></section>
+</main>
+
+<style>
+#contact .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+#contact p{margin:16px 0 22px}
+@media(max-width:700px){#contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="contact"><div class="in">
+<div><h2>Building something hard to explain? Good.</h2>
+<p>I'm looking for product marketing, go-to-market and storytelling roles at early-stage security companies with seriously good tech.</p>
+<a class="btn" href="https://www.linkedin.com/in/-evan-brown/">Message me on LinkedIn</a></div>
+<p>Off the clock I collect vinyl and work on my cheese knowledge as an apprentice cheesemonger. Bring opinions on either.</p>
+</div></footer>
+
+<script>
+{
+const T={
+microsoft:['Microsoft','#2f6bff',`<path d="M0 0h200v200H0z" fill="#2f6bff"/><g fill="none" stroke="#c4e6f2" stroke-width="9"><circle cx="100" cy="92" r="82"/><circle cx="100" cy="92" r="62"/></g><circle cx="100" cy="92" r="43" fill="#ffd447"/><path d="M100 68a15 15 0 0 1 8 28l7 27H85l7-27a15 15 0 0 1 8-28z" fill="#190d09"/>${[10,45,80,115,150,185].map((x,i)=>`<circle cx="${x+4}" cy="${172-i%2*6}" r="13" fill="#190d09"/><path d="M${x-16} 200a20 20 0 0 1 40 0z" fill="#190d09"/>`).join('')}`],
+dell:['Dell','#0c8f9c',`<path d="M0 0h200v200H0z" fill="#c4e6f2"/><path d="M0 140h200v60H0z" fill="#0c8f9c"/><path d="M52 84h84v74H52z" fill="#f4603a"/><path d="m136 84 24-16v72l-24 18z" fill="#b93b1b"/><path d="m52 84 26-16h82l-24 16z" fill="#ff9272"/><path d="M86 84h16v24H86z" fill="#ffd447"/><path d="M34 118C-4 40 80-6 150 34" fill="none" stroke="#190d09" stroke-width="10"/><path d="m142 14 32 30-42 12z" fill="#190d09"/>`],
+panel:['Panel Studio','#d6336c',`<path d="M0 0h200v200H0z" fill="#ffd447"/><path d="M12 12h104l-18 84H12z" fill="#d6336c"/><path d="M126 12h62v84h-80z" fill="#fff"/><path d="M12 106h176v82H12z" fill="#190d09"/><path d="m54 24 30 17v33L54 90 25 74V41z" fill="#fff"/><path d="m54 38 18 30H36z" fill="#190d09"/><path d="m150 28 6 16 17 1-13 11 4 17-14-10-14 10 4-17-13-11 17-1z" fill="#f4603a"/><path d="M28 172c26-62 50 16 74-24s42-22 70-24" fill="none" stroke="#ffd447" stroke-width="7" stroke-linecap="round"/><circle cx="172" cy="124" r="11" fill="#f4603a"/>`],
+heb:['H-E-B','#c92a2a',`<path d="M0 0h200v200H0z" fill="#c92a2a"/><circle cx="76" cy="76" r="25" fill="#ffd447"/><circle cx="118" cy="66" r="29" fill="#f4603a"/><path d="M118 38q2-16 16-18" stroke="#190d09" stroke-width="5" fill="none"/><path d="m142 90 14-64 14 6-6 60z" fill="#fff"/><path d="M26 88h148l-18 84H44z" fill="#fff"/><g stroke="#c92a2a" stroke-width="6"><path d="M64 104l8 54M100 104v54M136 104l-8 54"/></g><path d="M18 82h164v14H18z" fill="#190d09"/>`],
+buzz:['BuzzClear','#f59f00',`<path d="M0 0h200v128H0z" fill="#ff9272"/><circle cx="100" cy="122" r="58" fill="#ffd447"/><g stroke="#ffd447" stroke-width="8" stroke-linecap="round"><path d="M100 48V16M48 68 26 44M152 68l22-24M26 108H4M174 108h22"/></g><path d="M0 122h200v78H0z" fill="#3b1fa8"/><path d="M66 78h68l-9 104H75z" fill="#ffffffd9"/><path d="M70 118h60l-5 60H75z" fill="#7cc9e3"/><path d="M118 78h16l-9 104h-10z" fill="#ffffff80"/>`],
+lab:['Home lab','#17343f',`<path d="M0 0h200v200H0z" fill="#17343f"/>${[28,68,108,148].map((y,i)=>`<path d="M28 ${y}h144v32H28z" fill="${['#f4603a','#ffd447','#c4e6f2','#fff'][i]}"/><path d="M28 ${y+24}h144v8H28z" fill="#0003"/><circle cx="156" cy="${y+12}" r="5" fill="#190d09"/><path d="M40 ${y+12}h54" stroke="#190d09" stroke-width="5"/>`).join('')}`]
+};
+const $=i=>document.getElementById(i);
+document.querySelectorAll('[data-art]').forEach(s=>s.innerHTML=T[s.dataset.art][2]);
+$('crate').innerHTML=Object.entries(T).map(([k,t])=>`<button id="s-${k}" aria-pressed="${k==='microsoft'}"><svg viewBox="0 0 200 200" aria-hidden="true">${t[2]}</svg>${t[0]}</button>`).join('');
+const names=[['Bilbo',60,200,'#ffd447'],['Gimli',170,200,'#fff'],['Hagrid',280,150,'#f4603a'],['Icy Tower',420,104,'#2f6bff']];
+$('boxes').innerHTML=names.map(([n,x,y,c],i)=>{const w=[80,80,96,116][i],h=290-y,d=i===3?'#fff':'#190d09';return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${c}"/><path d="M${x+w-12} ${y}h6a6 6 0 0 1 6 6v${h-6}h-12z" fill="#0003"/><circle cx="${x+18}" cy="${y+18}" r="6" fill="${d}"/><path d="M${x+12} ${y+36}h${w-36}" stroke="${d}" stroke-width="4"/>${i===3?`<circle cx="${x+50}" cy="${y+92}" r="32" fill="#190d09"/><path d="M${x+50} ${y+64}v56M${x+22} ${y+92}h56" stroke="#c4e6f2" stroke-width="7"/><circle cx="${x+50}" cy="${y+92}" r="9" fill="#ffd447"/>`:''}<text x="${x+w/2}" y="324" text-anchor="middle" font-family="Archivo,Arial" font-weight="800" font-size="18" fill="currentColor">${n}</text>`}).join('');
+let timer;
+$('crate').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.id.slice(2),t=T[k];
+for(const o of $('crate').children)o.setAttribute('aria-pressed',o===b);
+$('np').textContent='Now playing: '+t[0];$('npl').href='#'+k;$('deck').classList.add('lift');clearTimeout(timer);
+timer=setTimeout(()=>{$('lab1').setAttribute('fill',t[1]);$('labt').textContent=t[0];$('deck').classList.remove('lift')},450)});
+}
+</script>
+</body>
+</html>
